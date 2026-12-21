@@ -7494,10 +7494,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"immer@npm:^11.2.14":
-  version: 11.2.14
-  resolution: "immer@npm:11.2.14"
-  checksum: 10c0/c9db7a7662ae3843f6b494783496b1d1888c3865c74773ce3f9f8a84a56a322b9b1539ffd99e647c9be64d0801f01c00226bc8118a31b336b43710c4e41b2751
+"immer@npm:^11.2.15":
+  version: 11.2.15
+  resolution: "immer@npm:11.2.15"
+  checksum: 10c0/782bd8edad19898c96171769fb651d95979b3fc06f8383ba933985136dbfd2f22fdd8779e31a3fb5dacf9f6c48e81bad44d2542f476f007ff384d5f88ea33061
   languageName: node
   linkType: hard
 
@@ -11347,7 +11347,7 @@ __metadata:
     eslint-plugin-testing-library: "npm:^7.16.3"
     eslint-plugin-unused-imports: "npm:^4.4.1"
     framer-motion: "npm:^15.0.2"
-    immer: "npm:^11.2.14"
+    immer: "npm:^11.2.15"
     jsdom: "npm:^31.3.0"
     next-themes: "npm:^0.4.6"
     parsimmon: "npm:^1.18.1"
