@@ -6368,9 +6368,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-jest@npm:^29.18.3":
-  version: 29.18.3
-  resolution: "eslint-plugin-jest@npm:29.18.3"
+"eslint-plugin-jest@npm:^29.18.8":
+  version: 29.18.8
+  resolution: "eslint-plugin-jest@npm:29.18.8"
   dependencies:
     "@typescript-eslint/utils": "npm:^8.0.0"
   peerDependencies:
@@ -6385,7 +6385,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 10c0/dc5a921721782b126caa66fe4c783949830cf2f2c15859125bf14248fecd679f2698395cbb6e08f63990f2619cb7aa16ff28cd993b53dfc96b1f98a3239fbc22
+  checksum: 10c0/9cbe937fb529cb94e876d7cfc89672829d1d5cc5273ab1bf66f0e95c1dc359d12ef5ca2d2741a293edf33a146c409eb76aebb9c94e3b5ea08553721fce6a9064
   languageName: node
   linkType: hard
 
@@ -11334,7 +11334,7 @@ __metadata:
     eslint-import-resolver-typescript: "npm:^4.4.6"
     eslint-plugin-cypress: "npm:^7.3.0"
     eslint-plugin-import: "npm:^2.32.0"
-    eslint-plugin-jest: "npm:^29.18.3"
+    eslint-plugin-jest: "npm:^29.18.8"
     eslint-plugin-jsx-a11y: "npm:^6.10.2"
     eslint-plugin-node: "npm:^11.1.0"
     eslint-plugin-prettier: "npm:^5.5.7"
